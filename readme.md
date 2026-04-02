@@ -103,7 +103,3 @@ projectile-simulation/
 ## Context
 
 This project was developed independently, outside of university coursework, as part of a self-directed computational physics portfolio. It demonstrates numerical ODE solving, event detection, and interactive scientific visualization with Python.
-
-## License
-
-MIT
